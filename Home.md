@@ -2,8 +2,8 @@
 LocationResources
 ---------------------------------------
 Version: 0.1.0
-Author: Murray Wood <murray@digitalpenguin.hk>
----------------------------------------
+Author: Murray Wood
+
 
 LocationResources is a basic integration between the Google Maps API and MODX Resources.
 It allows drag and drop in the MODX manager to position maps and set markers which is then reflected on the web context (or others).
